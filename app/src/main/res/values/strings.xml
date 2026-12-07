@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IndraX</string>
+    <string name="brand_wordmark">INDRAX</string>
+    <string name="brand_tagline">Beyond Limits. Beyond Digital.</string>
+    <string name="brand_subtagline">Create • Connect • Grow</string>
+    <string name="brand_origin">Made in India • Built for the World</string>
+    <string name="auth_welcome">Welcome Back!</string>
+    <string name="auth_continue_google">Continue with Google</string>
+    <string name="auth_subtitle">Sign in to sync your Reels, Profile, Shop orders, Cloud Vault, and IndraX AI across devices.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_inbox">Inbox</string>
+    <string name="nav_profile">Profile</string>
+    <string name="tab_for_you">For You</string>
+    <string name="tab_following">Following</string>
+    <string name="tab_trending">Trending</string>
+    <string name="cd_indrax_logo">IndraX logo</string>
+    <string name="cd_search">Search IndraX</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_like">Like reel</string>
+    <string name="cd_comment">Comments</string>
+    <string name="cd_save">Save reel</string>
+    <string name="cd_share">Share</string>
+    <string name="cd_settings">Settings</string>
+</resources>

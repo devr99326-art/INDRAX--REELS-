@@ -1,0 +1,155 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private authenticated user profile for IndraX",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Authenticated user UID" },
+        "displayName": { "type": "string", "description": "User display name" },
+        "handle": { "type": "string", "description": "Creator handle" },
+        "bio": { "type": "string", "description": "Profile bio" },
+        "email": { "type": "string", "description": "User email address" },
+        "avatarUrl": { "type": "string", "description": "Avatar photo URL or URI" },
+        "postsCount": { "type": "integer", "description": "Total user posts count" },
+        "followersCount": { "type": "integer", "description": "Followers count" },
+        "followingCount": { "type": "integer", "description": "Following count" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp on create" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp on update" }
+      },
+      "required": ["userId", "displayName", "handle", "bio", "postsCount", "followersCount", "followingCount", "createdAt", "updatedAt"]
+    },
+    "UserReel": {
+      "title": "UserReel",
+      "description": "User-created Reel or post in IndraX",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "creatorName": { "type": "string" },
+        "creatorHandle": { "type": "string" },
+        "caption": { "type": "string" },
+        "hashtags": { "type": "string" },
+        "soundTitle": { "type": "string" },
+        "category": { "type": "string", "enum": ["For You", "Following", "Trending", "Tech", "Creative"] },
+        "accentHex": { "type": "string" },
+        "mediaUri": { "type": "string" },
+        "likesCount": { "type": "integer" },
+        "commentsCount": { "type": "integer" },
+        "sharesCount": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "creatorName", "creatorHandle", "caption", "hashtags", "soundTitle", "category", "accentHex", "likesCount", "commentsCount", "sharesCount", "createdAt", "updatedAt"]
+    },
+    "ReelInteraction": {
+      "title": "ReelInteraction",
+      "description": "User like, bookmark, and comment state for a reel",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "reelId": { "type": "string" },
+        "title": { "type": "string" },
+        "creatorHandle": { "type": "string" },
+        "accentHex": { "type": "string" },
+        "liked": { "type": "boolean" },
+        "saved": { "type": "boolean" },
+        "lastComment": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "reelId", "title", "creatorHandle", "accentHex", "liked", "saved", "createdAt", "updatedAt"]
+    },
+    "VaultItem": {
+      "title": "VaultItem",
+      "description": "Item stored in IndraX Cloud Vault",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "category": { "type": "string", "enum": ["Notes", "Scripts", "Links", "Media"] },
+        "content": { "type": "string" },
+        "sizeLabel": { "type": "string" },
+        "pinned": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "title", "category", "content", "sizeLabel", "pinned", "createdAt", "updatedAt"]
+    },
+    "ShopOrder": {
+      "title": "ShopOrder",
+      "description": "Order placed in IndraX Shop",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "productId": { "type": "string" },
+        "productName": { "type": "string" },
+        "priceInr": { "type": "integer" },
+        "quantity": { "type": "integer" },
+        "status": { "type": "string", "enum": ["Confirmed", "Shipped", "Delivered"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "productId", "productName", "priceInr", "quantity", "status", "createdAt", "updatedAt"]
+    },
+    "InboxItem": {
+      "title": "InboxItem",
+      "description": "Notification or message in IndraX Inbox",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "senderName": { "type": "string" },
+        "senderHandle": { "type": "string" },
+        "preview": { "type": "string" },
+        "category": { "type": "string", "enum": ["System", "Creator", "Order", "AI"] },
+        "read": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "senderName", "senderHandle", "preview", "category", "read", "createdAt", "updatedAt"]
+    },
+    "AiChatMessage": {
+      "title": "AiChatMessage",
+      "description": "Message in IndraX AI assistant session",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "role": { "type": "string", "enum": ["user", "model"] },
+        "text": { "type": "string" },
+        "mode": { "type": "string", "enum": ["Chat", "Reel Script", "Shop Guide", "Tech"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "role", "text", "mode", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User profile document"
+    },
+    "/users/{userId}/reels/{reelId}": {
+      "schema": { "$ref": "#/entities/UserReel" },
+      "description": "User-created Reels and posts"
+    },
+    "/users/{userId}/reel_interactions/{reelId}": {
+      "schema": { "$ref": "#/entities/ReelInteraction" },
+      "description": "User likes, bookmarks, and comments"
+    },
+    "/users/{userId}/vault_items/{itemId}": {
+      "schema": { "$ref": "#/entities/VaultItem" },
+      "description": "IndraX Cloud Vault items"
+    },
+    "/users/{userId}/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/ShopOrder" },
+      "description": "IndraX Shop orders"
+    },
+    "/users/{userId}/inbox/{messageId}": {
+      "schema": { "$ref": "#/entities/InboxItem" },
+      "description": "IndraX Inbox notifications and messages"
+    },
+    "/users/{userId}/ai_messages/{messageId}": {
+      "schema": { "$ref": "#/entities/AiChatMessage" },
+      "description": "IndraX AI conversation history"
+    }
+  }
+}

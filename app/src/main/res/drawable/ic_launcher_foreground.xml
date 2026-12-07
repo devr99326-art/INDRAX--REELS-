@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left geometric gold pillar/wing ('I/D') -->
+    <path android:pathData="M30,30 L42,30 L49,47 L38,56 L38,78 L30,78 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="30"
+                android:startY="30"
+                android:endX="49"
+                android:endY="78"
+                android:type="linear">
+                <item android:color="#FFFFE066" android:offset="0.0" />
+                <item android:color="#FFF5B700" android:offset="0.5" />
+                <item android:color="#FFD97706" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Gold X downward right leg -->
+    <path android:pathData="M43,34 L53,34 L76,78 L64,78 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="43"
+                android:startY="34"
+                android:endX="76"
+                android:endY="78"
+                android:type="linear">
+                <item android:color="#FFFFD44D" android:offset="0.0" />
+                <item android:color="#FFE59400" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Sleek silver-white diagonal X swoosh upward -->
+    <path android:pathData="M36,74 C44,61 57,44 77,28 L80,31 C65,47 54,63 45,76 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="36"
+                android:startY="74"
+                android:endX="79"
+                android:endY="29"
+                android:type="linear">
+                <item android:color="#FFFFFFFF" android:offset="0.0" />
+                <item android:color="#FFCBD5E1" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Electric blue cyber orbit arc -->
+    <path
+        android:pathData="M24,62 C26,76 42,84 62,79 C75,76 85,66 84,54"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="24"
+                android:startY="62"
+                android:endX="84"
+                android:endY="54"
+                android:type="linear">
+                <item android:color="#FF38BDF8" android:offset="0.0" />
+                <item android:color="#FF2979FF" android:offset="0.6" />
+                <item android:color="#FFF5B700" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

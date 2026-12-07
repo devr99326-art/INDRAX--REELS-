@@ -1,0 +1,6 @@
+{
+  "name": "IndraX",
+  "description": "A complete digital ecosystem app featuring Reels, Creator Profiles, Shop, Browser, Cloud Vault, and AI Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
